@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>🎁 Món Quà Đặc Biệt</title>
+    <link rel="stylesheet" href="../css/gift-style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Background particles -->
+    <div class="particles">
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+    </div>
+
+    <div class="container">
+      <!-- Nút quay lại -->
+      <div class="back-button" onclick="goBack()">
+        <span class="back-icon">←</span>
+        <span class="back-text">Quay lại</span>
+      </div>
+
+      <!-- Nội dung hộp quà -->
+      <div class="gift-container">
+        <div class="gift-content">
+          <div class="gift-header">
+            <div class="header-decoration">
+              <span class="star">⭐</span>
+              <h1>🎁 Em chọn 1 trong 1 hộp quà</h1>
+              <span class="star">⭐</span>
+            </div>
+            <p class="gift-subtitle">Dành tặng em yêu</p>
+          </div>
+
+          <div class="gift-body">
+            <!-- 2 hộp quà -->
+            <div class="gifts-row">
+              <!-- Hộp quà 1 -->
+              <div class="clickable-gift" id="gift1">
+                <div class="gift-box">
+                  <div class="gift-ribbon">🎀</div>
+                  <div class="gift-body-box">🎁</div>
+                  <div class="gift-tag">Skin liên quân Kim Ngư Thần Nữ</div>
+                </div>
+              </div>
+
+              <!-- Hộp quà 2 -->
+              <div class="clickable-gift" id="gift2">
+                <div class="gift-box">
+                  <div class="gift-ribbon">🎀</div>
+                  <div class="gift-body-box">🎁</div>
+                  <div class="gift-tag">Anh</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="../js/gift-script.js"></script>
+  </body>
+</html>

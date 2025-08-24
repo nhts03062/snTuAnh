@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>🎂 Chúc Mừng Sinh Nhật! 🎂</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="letter">
+        <div class="letter-header">
+          <h1>🎉 Chúc Mừng Sinh Nhật! 🎉</h1>
+          <p class="subtitle">Hãy mở từng ổ khóa để khám phá điều bất ngờ!</p>
+        </div>
+
+        <div class="locks-container">
+          <div class="lock-item" data-lock="1">
+            <div class="lock">
+              <div class="lock-body">
+                <div class="lock-hole"></div>
+                <div class="lock-shackle"></div>
+              </div>
+              <div class="key"></div>
+            </div>
+            <p class="lock-label">Ổ khóa 1</p>
+          </div>
+
+          <div class="lock-item" data-lock="2">
+            <div class="lock">
+              <div class="lock-body">
+                <div class="lock-hole"></div>
+                <div class="lock-shackle"></div>
+              </div>
+              <div class="key"></div>
+            </div>
+            <p class="lock-label">Ổ khóa 2</p>
+          </div>
+
+          <div class="lock-item" data-lock="3">
+            <div class="lock">
+              <div class="lock-body">
+                <div class="lock-hole"></div>
+                <div class="lock-shackle"></div>
+              </div>
+              <div class="key"></div>
+            </div>
+            <p class="lock-label">Ổ khóa 3</p>
+          </div>
+        </div>
+
+        <!-- Nút mở khóa cuối cùng - ẩn ban đầu -->
+        <div
+          class="final-unlock-container"
+          id="finalUnlockContainer"
+          style="display: none"
+        >
+          <div class="final-unlock-button" id="finalUnlockButton">
+            <span class="button-text">🔓 Mở Khóa Cuối Cùng</span>
+            <div class="button-sparkles">
+              <span class="sparkle">✨</span>
+              <span class="sparkle">💎</span>
+              <span class="sparkle">🌟</span>
+            </div>
+          </div>
+          <p class="final-hint">🎁 Ấn để nhận phần thưởng đặc biệt!</p>
+        </div>
+
+        <div class="message">
+          <p>💝 Mỗi ổ khóa chứa một lời chúc đặc biệt dành cho bạn!</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

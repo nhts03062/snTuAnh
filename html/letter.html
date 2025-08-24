@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>💌 Phong Bì Tình Yêu</title>
+    <link rel="stylesheet" href="../css/letter-style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Background particles -->
+    <div class="particles">
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+    </div>
+
+    <div class="container">
+      <!-- Nút quay lại -->
+      <div class="back-button" onclick="goBack()">
+        <span class="back-icon">←</span>
+        <span class="back-text">Quay lại</span>
+      </div>
+
+      <!-- Bức thư chính -->
+      <div class="letter-container">
+        <!-- Phong bì -->
+        <div class="envelope-wrapper">
+          <div class="envelope" id="envelope">
+            <div class="envelope-front">
+              <div class="envelope-flap"></div>
+              <div class="envelope-body">
+                <div class="stamp">💌</div>
+                <div class="address">
+                  <span class="to-label">Gửi đến:</span>
+                  <span class="recipient">Em yêu của anh</span>
+                  <span class="heart-icon">💝</span>
+                </div>
+                <div class="sender">
+                  <span class="from-label">Từ:</span>
+                  <span class="sender-name">Anh yêu em</span>
+                </div>
+              </div>
+            </div>
+            <div class="envelope-back"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="../js/letter-script.js"></script>
+  </body>
+</html>

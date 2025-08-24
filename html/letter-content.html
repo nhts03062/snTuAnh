@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>💌 Nội Dung Thư Tình Yêu</title>
+    <link rel="stylesheet" href="../css/letter-content-style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Background particles -->
+    <div class="particles">
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+    </div>
+
+    <div class="container">
+      <!-- Nút quay lại -->
+      <div class="back-button" onclick="goBack()">
+        <span class="back-icon">←</span>
+        <span class="back-text">Quay lại</span>
+      </div>
+
+      <!-- Nội dung thư chính -->
+      <div class="letter-container">
+        <div class="letter-content" id="letterContent">
+          <div class="letter-paper">
+            <div class="letter-header">
+              <div class="header-decoration">
+                <span class="flower">🌸</span>
+                <h1>Chúc mừng sinh nhật em bé</h1>
+                <span class="flower">🌸</span>
+              </div>
+              <p class="date">Ngày: 23/08/2025</p>
+            </div>
+
+            <div class="letter-body">
+              <p class="greeting">Em yêu thân mến,</p>
+
+              <p class="message" id="messageText">
+                Chúc mừng sinh nhật em! 🎂🎉🎊<br />
+
+                Hôm nay là một ngày đặc biệt, ngày mà em chào đời và mang lại
+                niềm vui cho cuộc sống của anh. Em là món quà quý giá nhất mà
+                cuộc đời đã ban tặng cho anh. Mỗi ngày được ở bên em, anh cảm
+                thấy mình thật may mắn. Nụ cười của em, giọng nói của em, và tất
+                cả những điều nhỏ nhặt về em đều làm anh hạnh phúc. Chúc em một
+                sinh nhật thật vui vẻ, hạnh phúc và tràn đầy tình yêu! Mong rằng
+                em sẽ luôn mỉm cười và sống thật hạnh phúc. Anh yêu em rất
+                nhiều! 💕
+              </p>
+
+              <div class="signature">
+                <p class="signature-text">Với tất cả tình yêu,</p>
+                <p class="signature-name">Anh yêu của em</p>
+                <div class="signature-heart">❤️</div>
+              </div>
+            </div>
+
+            <!-- Hộp quà để click vào -->
+            <div class="gift-section">
+              <div class="gift-container" id="giftBox" style="display: none">
+                <div class="gift-box">
+                  <div class="gift-ribbon">🎀</div>
+                  <div class="gift-body-box">🎁</div>
+                  <div class="gift-tag">Click để nhận quà đặc biệt!</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="../js/letter-content-script.js"></script>
+  </body>
+</html>
